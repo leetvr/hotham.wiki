@@ -34,17 +34,45 @@ To kick my pants into action, I bet 3 of my close friends $1,500 that I could re
 
 Luckily, I was able to get the 3D object (an Asteroid, of all things!) rendering in the headset just in the nick of time. And thus, the very first Hotham app was born.
 
+Beyond my personal adventures in learning game engine development, I'm also incredibly passionate about pushing forward Rust as the defacto language for game development, and making VR a first class platform for games. So it seemed absolutely obvious that the project should be completely open source: rising tides lift all boats.
+
 ## Why not just be a Bevy plugin?
+That's a good question, and I think one that Hotham will need to constantly ask itself. A very reasonable argument could be made that work on Hotham is wasted effort that could be consolidated in Bevy, as it's clearly the leader in the Rust gamedev ecosystem. A hand-wave response could be that having different approaches also helps makes an ecosystem thrive, but that feels a little weak.
+
+The reason for me personally is I wanted to build a game engine that was exclusively focussed on mobile VR. That means making certain trade-offs and decisions that are difficult for even the large, established engines like Unreal and Unity: how do you have an engine that is equally optimised for use-cases on complete opposite ends of the resource spectrum: a 2D platformer for mobile devices on the one hand, and a 120hz, immersive, physically based 3D simulation in virtual reality on the other?
+
+At the time I initially investigated Bevy, there wasn't support for OpenXR, nor was there solid support for `wgpu`'s Vulkan backend running on Android. So to make things simple, I decided to just use Vulkan and OpenXR directly.
 
 ## What's your plan for the project?
+As far as I see it there are three possible models for the project:
+
+1. A fully open source, community driven project that's sponsored by individuals and large corporate donors (eg. Bevy, Blender, etc.)
+1. A commercial business that sells value-added products on top of the open source core (eg. Docker, etc.)
+1. A game studio that uses Hotham exclusively for its projects, and maintains the open source project.
+
+I do not consider the possibility of making Hotham "closed source". One 
+
+Option (3) is the most appealing to me because, well, I got into this whole thing because I wanted to make games to begin with! But games are notoriously difficult to make, and even harder to commercialise. But this is the option I'm heavily leaning towards.
+
+Option (1) seems very fun, as I'm incredibly passionate about an open source game engine's ability to help the Rust/VR ecosystem grow.
+
+Option (2) seems boring because business is boring.
 
 ## How are you funding the project?
+I used most of my savings to fund my work in 2021, so since then I've taken on small contract roles to keep a roof over my head and food on the table. There's also been people generous/insane enough to [sponsor the project](https://github.com/sponsors/leetvr), which has been incredibly helpful!
 
 ## Do you plan to support other devices?
+At the moment Hotham is almost exclusively designed for the Oculus Quest 2, as it is currently the most popular and most fully featured standalone VR headset.
+
+However, if another headset were to come along, we would certainly want to have first class support for it. Part of the appeal of OpenXR and Vulkan is that they are open standards, which should hopefully make the engine a bit more portable, should it come to that.
 
 ## Do you plan to support non-VR games?
+No. Bevy does an amazing job of that and it just makes no sense to overlap in that way. If you're hellbent on using Hotham for that purpose, it can certainly be done but I couldn't possibly understand why you'd want to do that!
 
 ## Why is it called Hotham?
+I was hiking up [Mount Hotham](https://en.wikipedia.org/wiki/Mount_Hotham) when the idea of making a VR game engine using Rust and Vulkan popped into my head. It's also a kind of self-deprecating Australian humour: Mount Hotham, while the tallest mountain in my home state of Victoria, is but 1.8KM tall, compared with Everest's 8.8KM. The gag being Hotham is the small, insignificant player compared to the big ones (eg. Unity/Unreal).
+
+Jokes are much funnier when you explain them.
 
 ## How do you pronounce "Hotham"?
 I was very surprised when I first got asked this question. I think it's because Hotham is an everyday word here in the east coast of Australia, so I'd never thought of someone referring to the project as "hot ham". That would be weird. Is hot ham a thing somebody would eat? Questions for another day.
