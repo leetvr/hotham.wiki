@@ -50,7 +50,7 @@ As far as I see it there are three possible models for the project:
 1. A commercial business that sells value-added products on top of the open source core (eg. Docker, etc.)
 1. A game studio that uses Hotham exclusively for its projects, and maintains the open source project.
 
-I do not consider the possibility of making Hotham "closed source". One 
+I do not consider the possibility of making Hotham "closed source".
 
 Option (3) is the most appealing to me because, well, I got into this whole thing because I wanted to make games to begin with! But games are notoriously difficult to make, and even harder to commercialise. But this is the option I'm heavily leaning towards.
 
