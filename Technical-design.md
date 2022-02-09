@@ -3,14 +3,14 @@ Want to peek under the hood of Hotham and see how it's working? Well come on in 
 
 ## Design philosophy
 ### TL;DR 😴 
-In sum, Hotham aims to be **laser focussed** on the goal of being a high performance, easy to use game engine for standalone VR headsets. It is 
+In sum, Hotham aims to be **laser focussed** on the goal of being a high performance, easy to use game engine for standalone VR headsets.
 
 ### Goals 🎯 
 Hotham has a couple of high level goals, or "guiding lights". Sometimes they're in alignment, sometimes they contradict one another, but they generally take the following order of precedence:
 
 1. Optimised for maximum possible performance on mobile VR headsets
 1. Boring, simple to reason about
-1. Easy to build simple VR applications quickly, possible to build complex things with more effort
+1. Easy to build simple VR applications quickly; possible to build complex things with more effort
 1. Support the Rust ecosystem and open standards
 
 ### Non goals 🙅🏻 
@@ -24,6 +24,7 @@ In addition to these goals, Hotham also has several "non goals" - things that ar
 1. Large, fully featured editor
 1. Exotic, unique design
 1. Extensibility, generalisability beyond core goals
+1. Generalised artificial intelligence
 
 ## High level design 🗺️ 
 At a high level, Hotham is just glue between OpenXR, Vulkan, the Rapier physics engine and the Oddio audio library, using `hecs`, an Entity Component System as its "central store of truth". In another lens, Hotham is essentially a "synchronisation" system between a simulation (eg. you game or application) and "the outside world", eg the headset display, user input, speakers, etc.
