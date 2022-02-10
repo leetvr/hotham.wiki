@@ -28,7 +28,7 @@ The Java JDK is required for APK signing, so you'll need to install that separat
 
 First, you'll need an Oculus Developer account. Go ahead and set one up.
 
-Once you're done, [put your device into Developer mode](https://developer.oculus.com/documentation/native/android/mobile-device-setup/)) and connect it to your machine.
+Once you're done, [put your device into Developer mode](https://developer.oculus.com/documentation/native/android/mobile-device-setup/) and connect it to your machine.
 
 With all that done, you should now be able to see your device from ADB:
 
