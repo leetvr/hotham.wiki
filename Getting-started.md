@@ -9,7 +9,11 @@ Here's how to do it.
 Make sure you've got [Git LFS](https://git-lfs.github.com/) installed and enabled for this repo. You'll have a _real_ bad time if you don't.
 
 ### Rust
-If you haven't got Rust installed yet, go ahead and install it from the official website: [Rust](https://www.rust-lang.org/tools/install)
+If you haven't got Rust installed yet, go ahead and install it [from the official website](https://www.rust-lang.org/tools/install). Once you've got `rustup` installed, go ahead and add the Android target too with
+
+```bash
+rustup target add aarch64-linux-android
+```
 
 ### Cargo APK
 [cargo apk](https://crates.io/crates/cargo-apk) is a tool that packages Rust applications into Android APKs so they can be run on mobile headsets. You can install it with: `cargo install cargo-apk`
@@ -27,6 +31,7 @@ Important notes:
 - Make sure you're using NDK r22b
 - Make sure you're using SDK 28
 - Make sure you have build-tools installed
+- Make sure you have platforms installed
 
 The Java JDK is required for APK signing, so you'll need to install that separately. It's recommended to use the Oracle distribution for best compatibility, but we haven't had any reports of issues using OpenJDK.
 
