@@ -16,7 +16,7 @@ If you haven't got Rust installed yet, go ahead and install it from the official
 
 ### Android SDK/NDK and Java JDK 
 #### With Android studio
-If you're happy with Android studio, you can install them together [from the official website](https://developer.android.com/studio). Note that you *must* use NDK r22b as `ndk-glue` has some issues with newer versions.
+If you're happy with Android studio, you can install them together [from the official website](https://developer.android.com/studio). Note that you *must* use NDK r22b and Android SDK 28 as `ndk-glue` has some issues with newer versions.
 
 #### Without Android studio
 If that's not your jam, you can download the NDK directly [here](https://github.com/android/ndk/wiki/Unsupported-Downloads#r22b) and either download the SDK directly, or install it with your system's package manager on [Windows](https://community.chocolatey.org/packages/android-sdk), [macOS](https://formulae.brew.sh/cask/android-sdk) or Linux.
@@ -25,6 +25,7 @@ Once you have the SDK installed, make sure you use `sdkmanager` to install `buil
 
 Important notes:
 - Make sure you're using NDK r22b
+- Make sure you're using SDK 28
 - Make sure you have build-tools installed
 
 The Java JDK is required for APK signing, so you'll need to install that separately. It's recommended to use the Oracle distribution for best compatibility, but we haven't had any reports of issues using OpenJDK.
