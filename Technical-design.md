@@ -12,19 +12,17 @@ Hotham has a couple of high level goals, or "guiding lights". Sometimes they're 
 1. Boring, simple to reason about
 1. Easy to build simple VR applications quickly; possible to build complex things with more effort
 1. Support the Rust ecosystem and open standards
+1. Ergonomic API
 
 ### Non goals 🙅🏻 
 In addition to these goals, Hotham also has several "non goals" - things that are not considered within the scope of the project:
 
-1. Flexibile, ergonomic API
 1. Device interoperability
 1. PCVR support
 1. Non-VR support
 1. Non-Rust scripting language
 1. Large, fully featured editor
 1. Exotic, unique design
-1. Extensibility, generalisability beyond core goals
-1. Generalised artificial intelligence
 
 ## High level design 🗺️ 
 At a high level, Hotham is just glue between OpenXR, Vulkan, the Rapier physics engine and the Oddio audio library, using `hecs`, an Entity Component System as its "central store of truth". In another lens, Hotham is essentially a "synchronisation" system between a simulation (eg. you game or application) and "the outside world", eg the headset display, user input, speakers, etc.
@@ -89,6 +87,8 @@ There are a number of maths libraries available in Rust, but we've chosen `nalge
 
 #### Why not `x`?
 Hotham initially used `cgmath` but `rapier`'s hard dependency on `nalgebra` made it a no-brainer switch.
+
+`glam` is also a well supported and widely used library, however given `rapier`'s hard dependency on `nalgebra` it would be very difficult to justify having two _completely separate_ maths libraries.
 
 ### Physics engine: `rapier`
 #### Why?
