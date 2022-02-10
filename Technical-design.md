@@ -79,7 +79,7 @@ Given we're interacting with very specific hardware, the only alternative would 
 Spatialised audio is a hard requirement for any 3D game, but it's especially important for VR to provide a feeling of immersion. There aren't many good spatial audio libraries in Rust, _except_ for `oddio`, which does pretty much exactly what we want. It is, again, another great [@Ralith](https://github.com/Ralith) library.
 
 #### Why not `x`?
-There aren't any other alternatives for spatialised audio in Rust that I'm aware of!
+There aren't any other alternatives for spatialised audio in Rust that I'm aware of. However, another alternative might be to wrap Oculus' proprietary [Oculus Audio libraries](https://developer.oculus.com/documentation/native/audio-intro/). This is a case of conflicting goals: on the one hand we want to support the Rust ecosystem, on the other hand the Oculus Audio library is extremely advanced, and would bring a lot of benefits to users. This is a decision that will need to be revisited in future.
 
 ### Maths library: `nalgebra`
 #### Why?
