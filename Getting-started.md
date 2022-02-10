@@ -9,7 +9,7 @@ Here's how to do it.
 Make sure you've got [Git LFS](https://git-lfs.github.com/) installed and enabled for this repo. You'll have a _real_ bad time if you don't.
 
 ### Rust
-If you haven't got Rust installed yet, go ahead and install it [from the official website](https://www.rust-lang.org/tools/install). Once you've got `rustup` installed, go ahead and add the Android target too with
+If you haven't got Rust installed yet, go ahead and install it [from the official website](https://www.rust-lang.org/tools/install). Once you've got `rustup` installed, add the Android target too with
 
 ```bash
 rustup target add aarch64-linux-android
