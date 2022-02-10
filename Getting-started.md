@@ -21,6 +21,8 @@ If you're happy with Android studio, you can install them together [from the off
 #### Without Android studio
 If that's not your jam, you can download the NDK directly [here](https://github.com/android/ndk/wiki/Unsupported-Downloads#r22b) and either download the SDK directly, or install it with your system's package manager on [Windows](https://community.chocolatey.org/packages/android-sdk), [macOS](https://formulae.brew.sh/cask/android-sdk) or Linux.
 
+Once you have the SDK installed, make sure you use `sdkmanager` to install `build-tools`. You can read [the docs](https://developer.android.com/studio/command-line/sdkmanager) if you haven't fiddled with `sdkmanager` before.
+
 Important notes:
 - Make sure you're using NDK r22b
 - Make sure you have build-tools installed
