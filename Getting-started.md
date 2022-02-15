@@ -86,6 +86,28 @@ Then you'll need to install some additional packages [(as per monado docs)](http
 `sudo apt install libopenxr-loader1 libopenxr-dev libopenxr1-monado`  
 `sudo apt install vulkan-validationlayers` 
 
+### Troubleshooting
+#### Linux Simulator Rendering Error  
+On occasion, Hotham will select the wrong graphics card for rendering. If that happens you'll see an error similar to the following:
+```shell
+[HOTHAM_VULKAN] Initialising Vulkan..
+Required Vulkan instance extensions: ["VK_KHR_surface", "VK_KHR_xlib_surface"]
+MESA-INTEL: warning: Performance support disabled, consider sysctl dev.i915.perf_stream_paranoid=0
+
+[HOTHAM_SIMULATOR] Created physical device: 0x55a35592f600
+[HOTHAM_VULKAN] Creating logical device..
+[HOTHAM_VULKAN] Using device extensions: ["VK_KHR_swapchain"]
+WARNING: lavapipe is not a conformant vulkan implementation, testing use only.
+../src/gallium/frontends/lavapipe/lvp_device.c:1216: VK_ERROR_FEATURE_NOT_PRESENT
+[HOTHAM_SIMULATOR] Destroy called..
+[HOTHAM_SIMULATOR] All things are now destroyed
+thread 'main' panicked at '!!FATAL ERROR - Unable to initialise OpenXR!!: Requested feature is not available on this device', hotham/src/engine.rs:73:30
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+```
+
+Manually exporting an env variable pointing to the correct icd should remedy the error:    
+`export VK_ICD_FILENAMES=/usr/share/vulkan/icd.d/nvidia_icd.json`, substituting `nvidia_icd.json` with your graphics card vendor.
+
 ## First build
 Phew! You made it through all the pre-requisites. Go ahead and stand up, have a stretch and make yourself a cup of tea/coffee/`your_beverage_of_choice`. You earned it! Don't worry, we'll still be here when you get back.
 
