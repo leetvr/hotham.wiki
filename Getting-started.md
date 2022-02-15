@@ -82,6 +82,9 @@ On Linux, you'll need to do a little more work. The steps are outlined [in the O
   }
 }
 ```
+Then you'll need to install some additional packages [(as per monado docs)](https://monado.freedesktop.org/getting-started.html#deb) and the Vulkan validation layers:  
+`sudo apt install libopenxr-loader1 libopenxr-dev libopenxr1-monado`  
+`sudo apt install vulkan-validationlayers` 
 
 ## First build
 Phew! You made it through all the pre-requisites. Go ahead and stand up, have a stretch and make yourself a cup of tea/coffee/`your_beverage_of_choice`. You earned it! Don't worry, we'll still be here when you get back.
