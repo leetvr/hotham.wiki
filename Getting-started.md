@@ -51,7 +51,7 @@ We've helpfully included a couple of Powershell scripts to automate things on Wi
 From the root directory, just run:
 
 ```powershell
-.\run_on_device.ps1
+.\examples\crab-saber\scripts\run_on_device.ps1
 ```
 
 And with any luck you should be good to go.
@@ -61,7 +61,7 @@ And with any luck you should be good to go.
 You know what to do. From the root directory run:
 
 ```bash
-./run_on_device.sh
+./examples/crab-saber/scripts/run_on_device.sh
 ```
 
 ### Troubleshooting
