@@ -1,9 +1,9 @@
-# Adding the Hotham Simulator to your development environment
+# Introductio
 > **NOTE**: This can get annoying if you use OpenXR regularly on your device, eg. for playing games. The Steam and Oculus apps both have handy ways of "restoring" the previous OpenXR runtime when you want to go back.
 
 Hotham comes with a lightweight OpenXR simulator to help ease development and run unit tests. To make that work on your device, you'll need to make sure your desktop is using the Hotham Simulator as your default runtime.
 
-#### Windows
+## Windows
 You'll need to add/modify the registry key `HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\OpenXR\ActiveRuntime` value so that it points to where you've got `<HOTHAM_LOCATION>\hotham-simulator\hotham_simulator.json`
 
 On my machine this looks like
@@ -15,7 +15,7 @@ On my machine this looks like
 
 You can find more details in the [OpenXR documentation](https://github.com/KhronosGroup/OpenXR-SDK-Source/blob/master/specification/loader/runtime.adoc#windows-active-runtime-location).
 
-#### Linux
+## Linux
 On Linux, you'll need to do a little more work. The steps are outlined [in the OpenXR documentation](https://github.com/KhronosGroup/OpenXR-SDK-Source/blob/master/specification/loader/runtime.adoc#linux-active-runtime-location), but you'll essentially need to create your own `active_runtime.json` file in `/etc/xdg/openxr/1/active_runtime.json` that looks something like this:
 
 ```json
