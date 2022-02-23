@@ -54,14 +54,5 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 Manually exporting an env variable pointing to the correct icd should remedy the error:    
 `export VK_ICD_FILENAMES=/usr/share/vulkan/icd.d/nvidia_icd.json`, substituting `nvidia_icd.json` with your graphics card vendor.
 
-## First build
-Phew! You made it through all the pre-requisites. Go ahead and stand up, have a stretch and make yourself a cup of tea/coffee/`your_beverage_of_choice`. You earned it! Don't worry, we'll still be here when you get back.
-
-Done? Good. Let's build this bad boy.
-
-### Building the whole gosh darn thing
-Let's build the entire repo, examples and all to make sure that you followed all the steps correctly. Here's the moment of truth:
-
-```bash
-cargo build
-```
+## Troubleshooting
+Hotham Simulator can be a pretty temperamental piece of software. It's still very much in its infancy and has _lots_ of bugs that need to be ironed out. But, the trusty Hotham community is always on hand to help. Just drop into [the Discord](https://discord.gg/SZEZUX6ZsQ) and we'll get you sorted!
