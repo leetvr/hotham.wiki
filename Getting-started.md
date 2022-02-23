@@ -39,6 +39,18 @@ The Java JDK is required for APK signing, so you'll need to install that separat
 - If you have a headset, you'll need to [set it up for Hotham development](https://github.com/leetvr/hotham/wiki/Headset-Setup)
 - Hotham comes with a simulator to help ease development, [here's how to set it up](https://github.com/leetvr/hotham/wiki/Adding-the-Hotham-Simulator-to-your-development-environment)
 
+## First build
+Phew! You made it through all the pre-requisites. Go ahead and stand up, have a stretch and make yourself a cup of tea/coffee/`your_beverage_of_choice`. You earned it! Don't worry, we'll still be here when you get back.
+
+Done? Good. Let's build this bad boy.
+
+### Building the whole gosh darn thing
+Let's build the entire repo, examples and all to make sure that you followed all the steps correctly. Here's the moment of truth:
+
+```bash
+cargo build
+```
+
 ## Troubleshooting
 Did it all explode in a fireball? Hopefully not. If it did, go back over the checklist above a couple times and see if you missed anything. If you're still running into issues, just [jump onto the Discord](https://discord.gg/SZEZUX6ZsQ) and we'll be able to sort you out!
 
