@@ -24,7 +24,7 @@ On Linux, you'll need to do a little more work. The steps are outlined [in the O
   "runtime": {
     "api_version": "1.0",
     "name": "Hotham Simulator",
-    "library_path": "<HOTHAM_INSTALL_LOCATION>/target/debug/hotham_simulator.dll"
+    "library_path": "<HOTHAM_INSTALL_LOCATION>/target/debug/libhotham_simulator.so"
   }
 }
 ```
