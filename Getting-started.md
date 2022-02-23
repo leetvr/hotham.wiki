@@ -79,6 +79,5 @@ You know what to do. From the root directory run:
 ### Troubleshooting
 There are so many things that can go wrong at this step. If you're still having trouble, [jump onto the Discord](https://discord.gg/SZEZUX6ZsQ) and we'll help you out!
 
-
 ## Next steps
 Alright! So you've played a bad version of Beat Saber.. now what? Well, more than likely you're going to want to create your first application. We're still in the process of documenting that, but for now, try copying the `simple_scene_example` or `beat_saber_example` directories into a new repository, getting them built and see what you can do with them!
