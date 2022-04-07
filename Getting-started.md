@@ -15,9 +15,6 @@ If you haven't got Rust installed yet, go ahead and install it [from the officia
 rustup target add aarch64-linux-android
 ```
 
-### Cargo APK
-[cargo apk](https://crates.io/crates/cargo-apk) is a tool that packages Rust applications into Android APKs so they can be run on mobile headsets. You can install it with: `cargo install cargo-apk`
-
 ### Android SDK/NDK and Java JDK 
 #### With Android studio
 If you're happy with Android studio, you can install them together [from the official website](https://developer.android.com/studio). Note that you *must* use NDK r22b and Android SDK 28 as `ndk-glue` has some issues with newer versions.
@@ -34,6 +31,12 @@ Important notes:
 - Make sure you have platforms installed
 
 The Java JDK is required for APK signing, so you'll need to install that separately. It's recommended to use the Oracle distribution for best compatibility, but we haven't had any reports of issues using OpenJDK.
+
+### Cargo APK
+[cargo apk](https://crates.io/crates/cargo-apk) is a tool that packages Rust applications into Android APKs so they can be run on mobile headsets. You can install it with: `cargo install cargo-apk`
+
+### Ninja and cmake
+You'll need to make sure you have both `ninja` and `cmake` available on your `PATH` somehow. On Windows, this can be a bit annoying, but you can find some packages to make this easier by installing the Chocolatey packages for [ninja](https://community.chocolatey.org/packages/ninja) and [cmake](https://community.chocolatey.org/packages/cmake) respectively.
 
 ## Setting up your development environment
 - If you have a headset, you'll need to [set it up for Hotham development](https://github.com/leetvr/hotham/wiki/Headset-Setup)
