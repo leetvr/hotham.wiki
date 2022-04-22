@@ -39,7 +39,12 @@ The Java JDK is required for APK signing, so you'll need to install that separat
 You'll need to make sure you have both `ninja` and `cmake` available on your `PATH` somehow. On Windows, this can be a bit annoying, but you can find some packages to make this easier by installing the Chocolatey packages for [ninja](https://community.chocolatey.org/packages/ninja) and [cmake](https://community.chocolatey.org/packages/cmake) respectively.
 
 ### `shaderc`
+> Note: `shaderc` does ship with the Vulkan SDK, so if you've got this installed, you can skip this step.
+
 We use [shaderc](https://github.com/google/shaderc) to compile our shaders at build time, so you'll need to make sure it's installed and available on your `PATH`.
+
+### Optional - Vulkan SDK
+The [Vulkan SDK](https://vulkan.lunarg.com/) comes with a bunch of useful tools for Vulkan development. We recommend installing it if you haven't already.
 
 ## Setting up your development environment
 - If you have a headset, you'll need to [set it up for Hotham development](https://github.com/leetvr/hotham/wiki/Headset-Setup)
