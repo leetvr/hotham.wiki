@@ -15,3 +15,13 @@ user@host:~/hotham$ adb devices
 List of devices attached
 1PASH9B12E0092	device
 ````
+
+## Troubleshooting
+
+If after running `adb devices` you get the message:
+```
+List of devices attached
+XXXXXXXX no permissions (user in plugdev group; are your udev rules wrong?); see [http://developer.android.com/tools/device.html]
+```
+
+Then follow the instructions [here](https://stackoverflow.com/a/53887437) to add a udev rule for your device.
