@@ -87,6 +87,12 @@ You know what to do. From the root directory run:
 ./examples/crab-saber/scripts/run_on_device.sh
 ```
 
+### Using the simulator
+After [setting up the simulator](https://github.com/leetvr/hotham/wiki/Adding-the-Hotham-Simulator-to-your-development-environment), running examples should be as simple as:
+```bash
+cargo run --bin hotham_crab_saber --release
+```
+
 ### Troubleshooting
 There are so many things that can go wrong at this step. If you're still having trouble, [jump onto the Discord](https://discord.gg/SZEZUX6ZsQ) and we'll help you out!
 
