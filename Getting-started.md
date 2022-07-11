@@ -17,7 +17,7 @@ rustup target add aarch64-linux-android
 
 ### Android SDK/NDK and Java JDK 
 #### With Android studio
-If you're happy with Android studio, you can install them together [from the official website](https://developer.android.com/studio). Note that you *must* use NDK r22b and Android SDK 28 as `ndk-glue` has some issues with newer versions.
+If you're happy with Android studio, you can install them together [from the official website](https://developer.android.com/studio). Note that you *must* use NDK r22b (22.1.7171670) and Android SDK 28 as `ndk-glue` has some issues with newer versions.
 
 #### Without Android studio
 If that's not your jam, you can download the NDK directly [here](https://github.com/android/ndk/wiki/Unsupported-Downloads#r22b) and either download the SDK directly, or install it with your system's package manager on [Windows](https://community.chocolatey.org/packages/android-sdk), [macOS](https://formulae.brew.sh/cask/android-sdk) or Linux.
