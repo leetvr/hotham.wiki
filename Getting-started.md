@@ -20,9 +20,9 @@ rustup target add aarch64-linux-android
 If you're happy with Android studio, you can install them together [from the official website](https://developer.android.com/studio). Note that you *must* use NDK r22b (22.1.7171670) and Android SDK 28 as `ndk-glue` has some issues with newer versions.
 
 #### Without Android studio
-If that's not your jam, you can download the NDK directly [here](https://github.com/android/ndk/wiki/Unsupported-Downloads#r22b) and either download the SDK directly, or install it with your system's package manager on [Windows](https://community.chocolatey.org/packages/android-sdk), [macOS](https://formulae.brew.sh/cask/android-sdk) or Linux.
+If that's not your jam, you can download the NDK directly [here](https://github.com/android/ndk/wiki/Unsupported-Downloads#r22b) and either download the Android command-line tools directly from [this link, scrolling down to "Command Line Tools"](https://developer.android.com/studio/index.html#downloads), or install it with your system's package manager on [Windows](https://community.chocolatey.org/packages/android-sdk), [macOS](https://formulae.brew.sh/cask/android-sdk) or Linux.
 
-Once you have the SDK installed, make sure you use `sdkmanager` to install `build-tools`. You can read [the docs](https://developer.android.com/studio/command-line/sdkmanager) if you haven't fiddled with `sdkmanager` before.
+Once you have the tools installed, make sure you use `sdkmanager` to install Android SDK 28 and the `build-tools` package. You can read [the docs](https://developer.android.com/studio/command-line/sdkmanager) if you haven't fiddled with `sdkmanager` before.
 
 Important notes:
 - Make sure you're using NDK r22b
