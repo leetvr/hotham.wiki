@@ -51,6 +51,8 @@ thread 'main' panicked at '!!FATAL ERROR - Unable to initialise OpenXR!!: Reques
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 ```
 
+(This can also manifest with `Extension specified does not exist`)
+
 Manually exporting an env variable pointing to the correct icd should remedy the error:    
 `export VK_ICD_FILENAMES=/usr/share/vulkan/icd.d/nvidia_icd.json`, substituting `nvidia_icd.json` with your graphics card vendor.
 
