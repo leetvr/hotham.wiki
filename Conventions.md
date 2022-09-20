@@ -13,7 +13,9 @@ That makes sense - the variable should give you something you expect. But what i
 
 Therein lies the real magic of conventions - they enforce *consistency*. As long as names are used consistently throughout a codebase, the actual name itself doesn't matter.
 
-# Current conventions
+# Conventions
 ## Spaces
-- `global` refers to the space sometimes called "world space", that is, the "top most transform".
-- `stage` refers to a space centered around the player.
+A space refers to a specific *frame of reference* for a coordinate system. When we say that an object has a translation of 10 on the x axis, it's 10 meters away from some specific origin point. We use a couple different spaces in Hotham:
+
+- `global` refers to the space sometimes called "world space" in other engines. It's a space shared by all objects with some arbitrary origin.
+- `stage` refers to a space whose origin is the location of the player's headset, with respect to the centre of their guardian (or [stage](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#spaces), in OpenXR parlance)
