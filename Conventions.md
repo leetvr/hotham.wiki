@@ -2,7 +2,7 @@
 ## Background
 [![image](https://user-images.githubusercontent.com/2022375/191195689-87cbf2be-9aa5-41dd-a1d7-92b1b97a78cd.png)](https://xkcd.com/927/)
 
-Everyone loves conventions! What could be more exciting than splitting hairs about the smallest difference in meaning between two words?
+Everyone loves conventions! What could be more exciting than splitting hairs about the smallest difference in ~~meaning~~ semantics between two words?
 
 In this document we try to outline our motivations behind conventions in general, some guidelines to use when creating them and, of course, an always incomplete list of the conventions we use inside the engine today.
 
