@@ -7,6 +7,8 @@ Everyone loves conventions! What could be more exciting than splitting hairs abo
 In this document we try to outline our motivations behind conventions in general, some guidelines to use when creating them and, of course, an always incomplete list of the conventions we use inside the engine today.
 
 ## Motivations and goals
+What is a convention, anyway? A convention is a *shared way of doing things*. Other people may do this same thing another way, or perhaps may do it many different ways, but *we* do *these* things *this way*.
+
 Why have conventions to begin with? The idea is to follow the *principle of least surprise*. If I access a variable called `position`, I wouldn't, for example, expect to get that object's velocity.
 
 That makes sense - the variable should give you something you expect. But what if `position` returns an `Isometry3` in one case and a `Vector3` in another? I would be very surprised! 
